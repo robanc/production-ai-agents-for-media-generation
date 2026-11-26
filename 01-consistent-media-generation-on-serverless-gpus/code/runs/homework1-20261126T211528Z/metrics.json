@@ -1,0 +1,100 @@
+{
+  "run_id": "20261126T211528Z",
+  "model_id": "Efficient-Large-Model/Sana_1600M_1024px_diffusers",
+  "asset_count": 10,
+  "gpu": "H100",
+  "region": "eu-north1",
+  "price_per_hour_usd": null,
+  "startup_seconds": 151.289,
+  "model_load_seconds": 50.561,
+  "generations": [
+    {
+      "asset": 1,
+      "filename": "card-01.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, reading a book beneath a starry winter sky. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 6.096542299997964,
+      "status": "saved"
+    },
+    {
+      "asset": 2,
+      "filename": "card-02.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, wrapping a golden gift at a wooden table. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.465064899999561,
+      "status": "saved"
+    },
+    {
+      "asset": 3,
+      "filename": "card-03.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, decorating a Christmas tree with red ornaments. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.5338738999998895,
+      "status": "saved"
+    },
+    {
+      "asset": 4,
+      "filename": "card-04.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, hanging a wreath on a cozy cottage door. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.425096700000722,
+      "status": "saved"
+    },
+    {
+      "asset": 5,
+      "filename": "card-05.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, building a snowman in a snowy garden. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.359314000001177,
+      "status": "saved"
+    },
+    {
+      "asset": 6,
+      "filename": "card-06.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, carrying a lantern through a snowy pine forest. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.373336799999379,
+      "status": "saved"
+    },
+    {
+      "asset": 7,
+      "filename": "card-07.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, baking star-shaped cookies in a warm kitchen. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.294335599999613,
+      "status": "saved"
+    },
+    {
+      "asset": 8,
+      "filename": "card-08.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, riding a wooden sled down a gentle snowy hill. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.3433495000026596,
+      "status": "saved"
+    },
+    {
+      "asset": 9,
+      "filename": "card-09.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, placing a gift beneath a Christmas tree. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.3309816000000865,
+      "status": "saved"
+    },
+    {
+      "asset": 10,
+      "filename": "card-10.png",
+      "prompt": "A Cavalier King Charles Spaniel with a silky chestnut-and-white coat, long feathered floppy ears, large round brown eyes, and a festive red knitted scarf, watching snow fall beside a glowing fireplace. watercolor storybook Christmas card illustration, soft painterly texture, warm festive colors, no text.",
+      "request_seconds": 2.3506414000003133,
+      "status": "saved"
+    }
+  ],
+  "pricing_type": "preemptible",
+  "startup_requested_at_utc": "2026-11-26T21:48:21.270425+00:00",
+  "ready_at_utc": "2026-11-26T21:51:56.053664+00:00",
+  "quoted_price_per_hour_usd": 0.79,
+  "price_source": "Nebius H100 eu-north1 price chart",
+  "price_checked_at_utc": "2026-11-26T21:39:18.130128+00:00",
+  "timing_source": "Nebius endpoint logs",
+  "startup_definition": "Resource provisioning begins to Sana model loading begins",
+  "model_load_definition": "Sana model loading begins to Sana reports ready",
+  "cost_estimates": {
+    "price_basis": "provisional quoted GPU hourly rate",
+    "fixed_cost_usd": 0.04429486111111111,
+    "mean_request_seconds": 2.7572536700001367,
+    "estimated_generation_cost_per_asset_usd": 0.0006050639998055856,
+    "estimated_cost_per_asset_n10_usd": 0.005034550110916697,
+    "projected_cost_per_asset_n1000_usd": 0.0006493588609166967,
+    "projected_total_n1000_usd": 0.6493588609166968
+  }
+}
