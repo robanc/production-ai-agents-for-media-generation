@@ -1,0 +1,58 @@
+{
+  "records": 200,
+  "completed_records": 50,
+  "outcome": "stopped_on_quality_limit",
+  "job_ids": [
+    "aijob-e00y0j52xt13gttkyb",
+    "aijob-e00kxyt51ykx664g6v",
+    "aijob-e00gxjbck6dgat4yt8"
+  ],
+  "peak_parallel_jobs": 2,
+  "actual_wall_min": 27.24,
+  "total_cost_usd": 0.739557,
+  "accepted_illustrations": 1,
+  "reviewed_illustrations": 5,
+  "completed_before_interruption": [
+    "k01",
+    "k02",
+    "k03",
+    "k04",
+    "k05"
+  ],
+  "generated_on_resume": [
+    "k06",
+    "k07",
+    "k08",
+    "k09",
+    "k10",
+    "k11",
+    "k12",
+    "k13",
+    "k14",
+    "k15",
+    "k16",
+    "k17",
+    "k18",
+    "k19",
+    "k20",
+    "k21",
+    "k22",
+    "k23",
+    "k24",
+    "k25"
+  ],
+  "regenerated_count": 0,
+  "fingerprints_unchanged": true,
+  "recovery_verified": true,
+  "acceptance_rate": 0.2,
+  "minimum_acceptance": 0.4,
+  "budget_usd": 5.0,
+  "gpu_cost_usd": 0.739171,
+  "judge_cost_usd": 0.000385,
+  "stop_reason": "Acceptance below minimum",
+  "batch_counts": {
+    "group-01-first": 5,
+    "group-01-resume": 20,
+    "group-02": 25
+  }
+}
