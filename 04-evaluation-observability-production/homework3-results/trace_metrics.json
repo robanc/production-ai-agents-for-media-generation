@@ -1,0 +1,31 @@
+{
+  "run_id": "homework3-christmas-v1",
+  "fixture": false,
+  "source": "mlflow traces",
+  "computed_at": "2026-12-22T20:35:59+00:00",
+  "records": {
+    "valid": 50,
+    "reviewed": 5,
+    "accepted": 1,
+    "untimed": 5
+  },
+  "success_rate": 0.02,
+  "p95_time_per_asset_s": 0.992,
+  "cost_per_accepted_asset_usd": 0.739557,
+  "fixed_cost_share": 0.9845,
+  "rejected_gpu_share": 0.0,
+  "totals": {
+    "step_cost_usd": 0.011475,
+    "fixed_cost_usd": 0.728082,
+    "total_cost_usd": 0.739557,
+    "gpu_s": 46.968
+  },
+  "most_expensive_record": {
+    "record_id": "k26",
+    "cost_usd": 0.001521,
+    "cost_by_step": {
+      "image": 0.001512,
+      "text": 9e-06
+    }
+  }
+}
